@@ -618,7 +618,7 @@ ___
 
 # Agents
 
-Response Status: Available
+Response Status: Unavailable
 ---
 
 Only Agents of `my Name` may interact with me when Response Status is set to Unavailable.
